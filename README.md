@@ -12,5 +12,10 @@ The Noble Quran app provides a comfortable, comprehensive, and ad-free reading e
 * **Dual Language:** Intuitive user interface fully localized in both English and Arabic.
 
 Download the app today and make reading the Quran an effortless part of your daily routine.
-* ***- Program Developer:*** Mr. Ahmed RASNAAMA
-* ***- Calligraphy and Decoration Rights:*** belong to Dar Al-Maarefa and Dar Al-Shamiya
+
+You can either download the windows versions from this repository, or download the Android version from the link bellow:
+https://play.google.com/store/apps/details?id=com.BestDevelopers.TheNobleQuran 
+
+
+* **Program Developer:** Mr. Ahmed RASNAAMA
+* **Calligraphy and Decoration Rights:** belong to Dar Al-Maarefa and Dar Al-Shamiya
